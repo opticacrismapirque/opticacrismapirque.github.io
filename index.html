@@ -1,250 +1,28 @@
-
-<!DOCTYPE html>
+<!doctype html>
 <html lang="es">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="Óptica Crisma Pirque. Encuentra tus armazones, lentes ópticos y lentes de sol. Consulta por WhatsApp.">
-<title>Óptica Crisma Pirque | Encuentra tu estilo</title>
-
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Catálogo de armazones de Óptica Crisma Pirque. Consulta disponibilidad y precio por WhatsApp.">
+<title>Catálogo de armazones | Óptica Crisma Pirque</title>
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-html{scroll-behavior:smooth}
-body{font-family:Arial,sans-serif;color:#252525;line-height:1.6}
-header{padding:20px 7%;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid #eee;background:white;position:sticky;top:0;z-index:10}
-.logo{font-size:26px;font-weight:bold;letter-spacing:3px}
-.logo span{color:#bd914b}
-nav a{color:#333;text-decoration:none;margin-left:22px;font-size:14px}
-.hero{min-height:490px;padding:90px 9%;display:flex;align-items:center;background:linear-gradient(120deg,#f5f1e9,#fff 75%)}
-.hero-content{max-width:650px}
-.eyebrow{color:#a17b3d;letter-spacing:4px;font-size:12px;font-weight:bold;text-transform:uppercase}
-h1{font-size:clamp(42px,6vw,68px);line-height:1.08;margin:20px 0;font-weight:500}
-h1 span{color:#a17b3d}
-.hero p{font-size:18px;color:#666;max-width:510px;margin-bottom:30px}
-.button{display:inline-block;padding:14px 25px;background:#252525;color:white;text-decoration:none;border-radius:3px;font-size:14px;margin:5px}
-.gold{background:#a17b3d}
-section{padding:75px 7%}
-.section-title{text-align:center;margin-bottom:42px}
-.section-title h2{font-size:34px;font-weight:500;margin-bottom:8px}
-.section-title p{color:#777}
-.catalog{background:#faf9f7}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.product{background:white;border:1px solid #eee;overflow:hidden;transition:.25s}
-.product:hover{transform:translateY(-5px);box-shadow:0 10px 25px #00000012}
-.product img{width:100%;height:235px;object-fit:contain;background:#f6f5f2;padding:12px}
-.product-info{text-align:center;padding:17px}
-.product-info h3{font-size:17px;margin-bottom:5px}
-.product-info p{font-size:13px;color:#888;margin-bottom:12px}
-.whatsapp{display:inline-block;background:#a17b3d;color:white;text-decoration:none;padding:10px 16px;font-size:13px;border-radius:3px}
-.whatsapp:hover{background:#87652f}
-.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:25px}
-.card{background:#f8f7f4;padding:35px 22px;text-align:center;border:1px solid #eee}
-.card .symbol{font-size:38px;margin-bottom:12px}
-.card h3{margin-bottom:10px}
-.card p{color:#777;font-size:14px}
-.about{background:#252525;color:white;text-align:center}
-.about h2{font-size:32px;margin-top:12px}
-.about p{max-width:700px;margin:20px auto;color:#ccc;font-size:17px}
-.contact{text-align:center;background:#f5f1e9}
-.contact p{margin:12px 0 25px;color:#666}
-footer{background:#1d1d1d;color:#bbb;padding:30px 8%;text-align:center;font-size:13px}
-footer strong{color:white}
-.floating{position:fixed;bottom:20px;right:20px;background:#25D366;color:white;text-decoration:none;padding:14px 19px;border-radius:40px;font-weight:bold;z-index:20;box-shadow:0 3px 12px #0003}
-@media(max-width:900px){.products{grid-template-columns:repeat(2,1fr)}}
-@media(max-width:600px){
-header{flex-direction:column;gap:12px}
-nav a{margin:0 7px;font-size:12px}
-.hero{padding:70px 7%}
-section{padding:55px 6%}
-.cards{grid-template-columns:1fr}
-.products{grid-template-columns:repeat(2,1fr);gap:12px}
-.product img{height:165px}
-.product-info{padding:12px 5px}
-.product-info h3{font-size:14px}
-.whatsapp{padding:9px 8px;font-size:11px}
-.section-title h2{font-size:27px}
-}
+:root{--ink:#242424;--gold:#a17b3d;--cream:#f6f3ed}
+*{box-sizing:border-box}body{margin:0;font-family:Arial,sans-serif;color:var(--ink);background:#fff}
+header{text-align:center;padding:42px 18px 30px;background:var(--cream)}
+header .brand{letter-spacing:3px;font-weight:700;font-size:24px}
+header .brand span{color:var(--gold)}
+header p{margin:10px 0 0;color:#666}
+main{max-width:1180px;margin:auto;padding:34px 18px 60px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:22px}
+.card{border:1px solid #e9e5de;background:#fff;padding:14px;text-align:center}
+.card img{display:block;width:100%;height:auto;aspect-ratio:3/2;object-fit:contain;background:#fff}
+.card h2{font-size:17px;font-weight:600;margin:13px 0 8px}
+.card a{display:inline-block;background:var(--ink);color:#fff;text-decoration:none;padding:11px 16px;border-radius:3px;font-size:13px}
+.card a:hover{background:var(--gold)}
+footer{text-align:center;background:#222;color:#ddd;padding:25px 15px;font-size:13px}
 </style>
 </head>
-
 <body>
-
-<header>
-<div class="logo">CRISMA<span>.</span></div>
-<nav>
-<a href="#inicio">Inicio</a>
-<a href="#productos">Armazones</a>
-<a href="#servicios">Servicios</a>
-<a href="#contacto">Contacto</a>
-</nav>
-</header>
-
-<main>
-
-<section class="hero" id="inicio">
-<div class="hero-content">
-<div class="eyebrow">Óptica Crisma · Pirque</div>
-<h1>Tu mirada merece <span>lo mejor.</span></h1>
-<p>Encuentra tus próximos lentes con estilo, calidad y atención cercana. Nos preocupamos de tu salud visual.</p>
-<a class="button gold" href="#productos">Ver armazones</a>
-<a class="button" href="#servicios">Nuestros servicios</a>
-</div>
-</section>
-
-<section class="catalog" id="productos">
-<div class="section-title">
-<div class="eyebrow">Nuestra colección</div>
-<h2>Encuentra tu estilo</h2>
-<p>Descubre nuestros modelos y consulta su precio directamente por WhatsApp.</p>
-</div>
-
-<div class="products">
-
-<div class="product">
-<img src="imagenes/armazon-01.jpg" alt="Armazón Foose negro">
-<div class="product-info">
-<h3>Modelo 01</h3>
-<p>Diseño clásico · Foose</p>
-<a class="whatsapp" href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20del%20armaz%C3%B3n%20modelo%2001" target="_blank">Consultar precio</a>
-</div>
-</div>
-
-<div class="product">
-<img src="imagenes/armazon-02.jpg" alt="Armazón óptico negro">
-<div class="product-info">
-<h3>Modelo 02</h3>
-<p>Diseño rectangular</p>
-<a class="whatsapp" href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20del%20armaz%C3%B3n%20modelo%2002" target="_blank">Consultar precio</a>
-</div>
-</div>
-
-<div class="product">
-<img src="imagenes/armazon-03.jpg" alt="Armazón azul Maddox">
-<div class="product-info">
-<h3>Modelo 03</h3>
-<p>Diseño moderno · Azul</p>
-<a class="whatsapp" href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20del%20armaz%C3%B3n%20modelo%2003" target="_blank">Consultar precio</a>
-</div>
-</div>
-
-<div class="product">
-<img src="imagenes/armazon-04.jpg" alt="Armazón Foose verde">
-<div class="product-info">
-<h3>Modelo 04</h3>
-<p>Diseño juvenil · Foose</p>
-<a class="whatsapp" href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20del%20armaz%C3%B3n%20modelo%2004" target="_blank">Consultar precio</a>
-</div>
-</div>
-
-<div class="product">
-<img src="imagenes/armazon-05.jpg" alt="Armazón Maddox azul">
-<div class="product-info">
-<h3>Modelo 05</h3>
-<p>Diseño elegante · Maddox</p>
-<a class="whatsapp" href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20del%20armaz%C3%B3n%20modelo%2005" target="_blank">Consultar precio</a>
-</div>
-</div>
-
-<div class="product">
-<img src="imagenes/armazon-06.jpg" alt="Armazón óptico café">
-<div class="product-info">
-<h3>Modelo 06</h3>
-<p>Diseño contemporáneo</p>
-<a class="whatsapp" href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20del%20armaz%C3%B3n%20modelo%2006" target="_blank">Consultar precio</a>
-</div>
-</div>
-
-<div class="product">
-<img src="imagenes/armazon-07.jpg" alt="Armazón transparente café">
-<div class="product-info">
-<h3>Modelo 07</h3>
-<p>Diseño transparente</p>
-<a class="whatsapp" href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20del%20armaz%C3%B3n%20modelo%2007" target="_blank">Consultar precio</a>
-</div>
-</div>
-
-<div class="product">
-<img src="imagenes/armazon-08.jpg" alt="Armazón Maddox oscuro">
-<div class="product-info">
-<h3>Modelo 08</h3>
-<p>Diseño clásico · Maddox</p>
-<a class="whatsapp" href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20del%20armaz%C3%B3n%20modelo%2008" target="_blank">Consultar precio</a>
-</div>
-</div>
-
-<div class="product">
-<img src="imagenes/armazon-09.jpg" alt="Armazón Clooney burdeo">
-<div class="product-info">
-<h3>Modelo 09</h3>
-<p>Diseño femenino · Burdeo</p>
-<a class="whatsapp" href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20del%20armaz%C3%B3n%20modelo%2009" target="_blank">Consultar precio</a>
-</div>
-</div>
-
-<div class="product">
-<img src="imagenes/armazon-10.jpg" alt="Armazón Maddox negro">
-<div class="product-info">
-<h3>Modelo 10</h3>
-<p>Diseño urbano · Maddox</p>
-<a class="whatsapp" href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20del%20armaz%C3%B3n%20modelo%2010" target="_blank">Consultar precio</a>
-</div>
-</div>
-
-</div>
-</section>
-
-<section id="servicios">
-<div class="section-title">
-<div class="eyebrow">Óptica Crisma</div>
-<h2>Todo para tu salud visual</h2>
-<p>Atención cercana y soluciones para tus ojos.</p>
-</div>
-<div class="cards">
-<div class="card">
-<div class="symbol">👓</div>
-<h3>Lentes ópticos</h3>
-<p>Alternativas de lentes para tus necesidades visuales.</p>
-</div>
-<div class="card">
-<div class="symbol">✨</div>
-<h3>Armazones</h3>
-<p>Variedad de modelos, colores y estilos.</p>
-</div>
-<div class="card">
-<div class="symbol">🕶️</div>
-<h3>Lentes de sol</h3>
-<p>Protección y estilo para disfrutar cada día.</p>
-</div>
-</div>
-</section>
-
-<section class="about">
-<div class="eyebrow">Cerca de ti</div>
-<h2>Tu salud visual nos importa</h2>
-<p>En Óptica Crisma queremos entregarte una atención cercana y ayudarte a encontrar la mejor alternativa para tus ojos.</p>
-<a class="button gold" href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20informaci%C3%B3n%20sobre%20los%20servicios%20de%20%C3%93ptica%20Crisma" target="_blank">Hablar por WhatsApp</a>
-</section>
-
-<section class="contact" id="contacto">
-<div class="section-title">
-<h2>Ven a conocernos</h2>
-<p>Estamos en Pirque, Región Metropolitana, Chile.</p>
-</div>
-<a class="button gold" href="https://wa.me/56983935747" target="_blank">Contáctanos por WhatsApp</a>
-<a class="button" href="https://www.instagram.com/opticacrismapirque/" target="_blank">Instagram</a>
-</section>
-
-</main>
-
-<footer>
-<strong>ÓPTICA CRISMA PIRQUE</strong>
-<p>Salud visual, estilo y confianza.</p>
-<p>© 2026 Óptica Crisma. Todos los derechos reservados.</p>
-</footer>
-
-<a class="floating" href="https://wa.me/56983935747?text=Hola%2C%20vengo%20desde%20la%20p%C3%A1gina%20web%20de%20%C3%93ptica%20Crisma" target="_blank">WhatsApp</a>
-
-</body>
-</html>
-
-
+<header><div class="brand">CRISMA<span>.</span></div><h1>Catálogo de armazones</h1><p>Óptica Crisma Pirque · Consulta disponibilidad y precio por WhatsApp</p></header>
+<main><div class="grid">
+<article class="card"><img src="imagenes/armazon-01.jpg" alt="Armazón Modelo 01" loading="lazy"><h2>Modelo 01</h2><a href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20armaz%C3%B3n%20Modelo%2001%20de%20%C3%93ptica%20Crisma." target="_blank" rel="noopener">Consultar precio por WhatsApp</a></article>\n<article class="card"><img src="imagenes/armazon-02.jpg" alt="Armazón Modelo 02" loading="lazy"><h2>Modelo 02</h2><a href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20armaz%C3%B3n%20Modelo%2002%20de%20%C3%93ptica%20Crisma." target="_blank" rel="noopener">Consultar precio por WhatsApp</a></article>\n<article class="card"><img src="imagenes/armazon-03.jpg" alt="Armazón Modelo 03" loading="lazy"><h2>Modelo 03</h2><a href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20armaz%C3%B3n%20Modelo%2003%20de%20%C3%93ptica%20Crisma." target="_blank" rel="noopener">Consultar precio por WhatsApp</a></article>\n<article class="card"><img src="imagenes/armazon-04.jpg" alt="Armazón Modelo 04" loading="lazy"><h2>Modelo 04</h2><a href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20armaz%C3%B3n%20Modelo%2004%20de%20%C3%93ptica%20Crisma." target="_blank" rel="noopener">Consultar precio por WhatsApp</a></article>\n<article class="card"><img src="imagenes/armazon-05.jpg" alt="Armazón Modelo 05" loading="lazy"><h2>Modelo 05</h2><a href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20armaz%C3%B3n%20Modelo%2005%20de%20%C3%93ptica%20Crisma." target="_blank" rel="noopener">Consultar precio por WhatsApp</a></article>\n<article class="card"><img src="imagenes/armazon-06.jpg" alt="Armazón Modelo 06" loading="lazy"><h2>Modelo 06</h2><a href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20armaz%C3%B3n%20Modelo%2006%20de%20%C3%93ptica%20Crisma." target="_blank" rel="noopener">Consultar precio por WhatsApp</a></article>\n<article class="card"><img src="imagenes/armazon-07.jpg" alt="Armazón Modelo 07" loading="lazy"><h2>Modelo 07</h2><a href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20armaz%C3%B3n%20Modelo%2007%20de%20%C3%93ptica%20Crisma." target="_blank" rel="noopener">Consultar precio por WhatsApp</a></article>\n<article class="card"><img src="imagenes/armazon-08.jpg" alt="Armazón Modelo 08" loading="lazy"><h2>Modelo 08</h2><a href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20armaz%C3%B3n%20Modelo%2008%20de%20%C3%93ptica%20Crisma." target="_blank" rel="noopener">Consultar precio por WhatsApp</a></article>\n<article class="card"><img src="imagenes/armazon-09.jpg" alt="Armazón Modelo 09" loading="lazy"><h2>Modelo 09</h2><a href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20armaz%C3%B3n%20Modelo%2009%20de%20%C3%93ptica%20Crisma." target="_blank" rel="noopener">Consultar precio por WhatsApp</a></article>\n<article class="card"><img src="imagenes/armazon-10.jpg" alt="Armazón Modelo 10" loading="lazy"><h2>Modelo 10</h2><a href="https://wa.me/56983935747?text=Hola%2C%20quisiera%20consultar%20el%20precio%20y%20disponibilidad%20del%20armaz%C3%B3n%20Modelo%2010%20de%20%C3%93ptica%20Crisma." target="_blank" rel="noopener">Consultar precio por WhatsApp</a></article>\n</div></main><footer><strong>ÓPTICA CRISMA PIRQUE</strong><br>Salud visual, estilo y confianza.</footer></body></html>
