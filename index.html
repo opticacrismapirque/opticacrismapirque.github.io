@@ -111,6 +111,22 @@ nav a:hover {
   background: var(--naranjo);
 }
 
+.boton-instagram {
+  background: #C13584;
+}
+
+.boton-instagram:hover {
+  background: #9b2868;
+}
+
+.boton-maps {
+  background: #2879c7;
+}
+
+.boton-maps:hover {
+  background: #185b99;
+}
+
 section {
   padding: 65px 7%;
   text-align: center;
@@ -168,6 +184,18 @@ section h2 {
   background: var(--fondo);
 }
 
+.botones-contacto {
+  margin-top: 25px;
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.botones-contacto .boton {
+  min-width: 210px;
+}
+
 footer {
   background: var(--negro);
   color: white;
@@ -178,6 +206,11 @@ footer {
 
 footer strong {
   color: var(--naranjo);
+}
+
+footer a {
+  color: white;
+  text-decoration: none;
 }
 
 @media(max-width:600px) {
@@ -192,6 +225,16 @@ footer strong {
 
   .hero {
     padding: 50px 18px;
+  }
+
+  .botones-contacto {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .botones-contacto .boton {
+    width: 100%;
+    margin: 0;
   }
 }
 </style>
@@ -210,6 +253,8 @@ footer strong {
     <a href="#servicios">Servicios</a>
     <a href="catalogo.html">Armazones</a>
     <a href="#contacto">Contacto</a>
+    <a href="https://www.instagram.com/opticacrismapirque/"
+       target="_blank" rel="noopener">Instagram</a>
   </nav>
 </header>
 
@@ -330,14 +375,32 @@ footer strong {
 
   <p class="intro">
     ¿Buscas una óptica en Pirque?
-    Escríbenos y consulta por nuestros productos,
-    servicios, horarios y disponibilidad.
+    Escríbenos, síguenos en Instagram o visítanos.
+    Consulta por nuestros productos, servicios,
+    horarios y disponibilidad.
   </p>
 
-  <a class="boton boton-naranja"
-     href="https://wa.me/56983935747">
-     HABLAR POR WHATSAPP
-  </a>
+  <div class="botones-contacto">
+
+    <a class="boton boton-naranja"
+       href="https://wa.me/56983935747"
+       target="_blank" rel="noopener">
+       HABLAR POR WHATSAPP
+    </a>
+
+    <a class="boton boton-instagram"
+       href="https://www.instagram.com/opticacrismapirque/"
+       target="_blank" rel="noopener">
+       VISITAR INSTAGRAM
+    </a>
+
+    <a class="boton boton-maps"
+       href="https://maps.app.goo.gl/3uTPPzDEsy5nzmTc7"
+       target="_blank" rel="noopener">
+       CÓMO LLEGAR
+    </a>
+
+  </div>
 
 </section>
 
@@ -346,7 +409,11 @@ footer strong {
 <footer>
   <strong>ÓPTICA CRISMA PIRQUE</strong><br>
   Salud visual, estilo y confianza.<br>
-  Pirque, Región Metropolitana, Chile.
+  Pirque, Región Metropolitana, Chile.<br>
+  <a href="https://www.instagram.com/opticacrismapirque/"
+     target="_blank" rel="noopener">
+     Instagram: @opticacrismapirque
+  </a>
 </footer>
 
 </body>
